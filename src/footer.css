@@ -1,0 +1,361 @@
+/* Footer */
+.ms-footer-stage {
+  --ms-container-pad: clamp(1.25rem, 4vw, 4rem);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-serif: var(--serif, Georgia, serif);
+  position: relative;
+  z-index: 12;
+  background: #F4F0E8;
+  margin-top: auto;
+  padding: 0;
+  min-height: 112vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.ms-footer {
+  position: relative;
+  background: #F4F0E8;
+  color: #F6F4EF;
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.ms-footer-bg {
+  position: absolute;
+  inset: 0;
+  background: #000000;
+  z-index: 0;
+  will-change: clip-path;
+}
+
+.ms-footer-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 6.5rem var(--ms-container-pad) 4rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ms-footer-top {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2.5rem;
+  padding-bottom: 5rem;
+  border-bottom: 1px solid rgba(246, 244, 239, 0.2);
+}
+
+.ms-footer-pitch {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.ms-footer-eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: #C9A468;
+  margin: 0 0 1rem;
+}
+
+.ms-footer-headline {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3.6vw, 3.6rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: #FFFFFF;
+}
+
+.ms-footer-line {
+  display: block;
+}
+
+.ms-footer-headline em {
+  font-style: normal;
+  color: #C9A468;
+}
+
+.ms-footer-copy {
+  margin: 1.15rem 0 1.6rem;
+  max-width: 480px;
+  color: #F6F4EF;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.ms-footer-cta {
+  display: inline-block;
+  color: #F6F4EF;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid rgba(246, 244, 239, 0.45);
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.2s cubic-bezier(.22,1,.36,1);
+}
+
+.ms-footer-cta:hover {
+  color: #C9A468;
+  border-color: #C9A468;
+  transform: translateX(4px);
+}
+
+.ms-footer-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.ms-footer-heading {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #C9A468;
+}
+
+.ms-footer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ms-footer-list a {
+  color: #F6F4EF;
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  transition: color 0.15s ease;
+}
+
+.ms-footer-list a:hover {
+  color: #C9A468;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.ms-footer-social-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ms-social-tile {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  background: #C9A468;
+  color: #000000;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.ms-social-tile svg {
+  width: 28px;
+  height: 28px;
+}
+
+.ms-social-tile:hover {
+  background: #F6F4EF;
+  transform: translateY(-2px);
+}
+
+.ms-footer-brand-row {
+  padding-top: 3rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.ms-footer-wordmark {
+  display: inline-block;
+}
+
+.ms-footer-logo {
+  display: block;
+  width: clamp(220px, 28vw, 340px);
+  height: auto;
+  filter: invert(1) hue-rotate(180deg);
+}
+
+.ms-footer-closing {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  color: #F6F4EF;
+}
+
+.ms-footer-bottom {
+  position: relative;
+  z-index: 1;
+  background: #020202;
+  color: #F6F4EF;
+}
+
+.ms-footer-bottom-inner {
+  width: 100%;
+  padding: 1rem var(--ms-container-pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+.ms-footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.ms-footer-legal-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.ms-footer-legal a {
+  color: #F6F4EF;
+  text-decoration: none;
+}
+
+.ms-footer-legal a:hover {
+  color: #C9A468;
+  text-decoration: underline;
+}
+
+.ms-footer-copyright {
+  margin: 0;
+  color: #F6F4EF;
+}
+
+/* Tablet landscape & small laptop (769px–1024px) */
+@media (max-width: 1024px) {
+  .ms-footer-main {
+    padding: 5rem var(--ms-container-pad) 3rem;
+  }
+
+  .ms-footer-top {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2rem;
+    padding-bottom: 3.5rem;
+  }
+}
+
+/* Tablet (481px–768px) */
+@media (max-width: 768px) {
+  .ms-footer-stage {
+    min-height: auto;
+  }
+
+  .ms-footer {
+    min-height: auto;
+  }
+
+  .ms-footer-main {
+    padding: 4rem var(--ms-container-pad) 2.5rem;
+  }
+
+  .ms-footer-top {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .ms-footer-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ms-footer-brand-row {
+    padding-top: 2.25rem;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* Mobile (320px–480px) */
+@media (max-width: 480px) {
+  .ms-footer-main {
+    padding: 3.25rem 1.25rem 2rem;
+  }
+
+  .ms-footer-headline {
+    font-size: clamp(1.75rem, 8.2vw, 2.2rem);
+  }
+
+  .ms-footer-copy {
+    font-size: 0.95rem;
+  }
+
+  .ms-footer-columns {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .ms-footer-social-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .ms-social-tile {
+    width: 46px;
+    height: 46px;
+  }
+
+  .ms-social-tile svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .ms-footer-logo {
+    width: min(220px, 72vw);
+  }
+
+  .ms-footer-bottom-inner {
+    padding: 1rem 1.25rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-size: 0.72rem;
+  }
+}
+
+/* Ultra-wide (1921px+) */
+@media (min-width: 1921px) {
+  .ms-footer-main,
+  .ms-footer-bottom-inner {
+    max-width: 1840px;
+    margin: 0 auto;
+  }
+}
