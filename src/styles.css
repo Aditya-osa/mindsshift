@@ -35,11 +35,11 @@ button, a { font: inherit; color: inherit; background: none; border: 0; cursor: 
 .tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
 .tile:hover img { transform: scale(1.06); }
 .work__info { position: absolute; visibility: hidden; }
-.work__lines { display: flex; align-items: flex-start; }
+.work__lines { display: flex; align-items: flex-start; gap: calc(28 * var(--u)); }
 .work__lines > * { transform-origin: 50% 60%; }
-.work__info h2 { font-weight: 400; font-size: calc(21 * var(--u)); letter-spacing: -.02em; width: calc(213 * var(--u)); white-space: nowrap; color: var(--muted); }
-.work__info h2 small { font-size: .68em; opacity: .6; margin-right: 2px; }
-.work__info p { font-size: calc(14 * var(--u)); line-height: 1.2; width: calc(220 * var(--u)); color: var(--muted); margin-top: calc(-5 * var(--u)); }
+.work__info h2 { font-weight: 400; font-size: calc(21 * var(--u)); letter-spacing: -.02em; min-width: calc(213 * var(--u)); width: auto; flex-shrink: 0; white-space: nowrap; color: var(--muted); }
+.work__info h2 small { font-size: .68em; opacity: .6; margin-right: 4px; }
+.work__info p { font-size: calc(14 * var(--u)); line-height: 1.25; width: calc(260 * var(--u)); color: var(--muted); margin-top: 0; }
 
 .pill, .see { display: inline-flex; align-items: center; justify-content: center; border-radius: 99px; font-weight: 500; }
 .see { position: absolute; translate: 0; transform: translateX(-100%); pointer-events: auto; background: var(--ink); color: var(--bg); width: calc(103 * var(--u)); height: calc(34 * var(--u)); font-size: calc(14 * var(--u)); visibility: hidden; }
