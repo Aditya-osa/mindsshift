@@ -17,7 +17,7 @@ export default function Work() {
   const [hover, setHover] = useState(null);
   const [shown, setShown] = useState(PROJECTS[0]);
   const lines = useRef(null);
-  const wasHidden = useRef(true);
+  const wasHidden = useRef(false);
 
   useTimeline((t, { W, H, portrait, sx, sy }) => {
     const outOfRange = t < 7.75 || t > 16.35;

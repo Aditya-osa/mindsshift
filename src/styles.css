@@ -31,10 +31,10 @@ button, a { font: inherit; color: inherit; background: none; border: 0; cursor: 
 .ribbon { inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
 
 .work { inset: 0; z-index: 4; pointer-events: none; }
-.tile { position: absolute; left: 0; top: 0; overflow: hidden; pointer-events: auto; will-change: transform; }
+.tile { position: absolute; left: 0; top: 0; overflow: hidden; pointer-events: auto; will-change: transform; visibility: hidden; }
 .tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
 .tile:hover img { transform: scale(1.06); }
-.work__info { position: absolute; }
+.work__info { position: absolute; visibility: hidden; }
 .work__lines { display: flex; align-items: flex-start; }
 .work__lines > * { transform-origin: 50% 60%; }
 .work__info h2 { font-weight: 400; font-size: calc(21 * var(--u)); letter-spacing: -.02em; width: calc(213 * var(--u)); white-space: nowrap; color: var(--muted); }
@@ -42,7 +42,7 @@ button, a { font: inherit; color: inherit; background: none; border: 0; cursor: 
 .work__info p { font-size: calc(14 * var(--u)); line-height: 1.2; width: calc(220 * var(--u)); color: var(--muted); margin-top: calc(-5 * var(--u)); }
 
 .pill, .see { display: inline-flex; align-items: center; justify-content: center; border-radius: 99px; font-weight: 500; }
-.see { position: absolute; translate: 0; transform: translateX(-100%); pointer-events: auto; background: var(--ink); color: var(--bg); width: calc(103 * var(--u)); height: calc(34 * var(--u)); font-size: calc(14 * var(--u)); }
+.see { position: absolute; translate: 0; transform: translateX(-100%); pointer-events: auto; background: var(--ink); color: var(--bg); width: calc(103 * var(--u)); height: calc(34 * var(--u)); font-size: calc(14 * var(--u)); visibility: hidden; }
 /* rolling label on hover */
 [data-text] { position: relative; display: block; overflow: hidden; line-height: 1.3; -webkit-text-fill-color: transparent; white-space: nowrap; }
 [data-text]::before, [data-text]::after { content: attr(data-text); position: absolute; inset: 0; -webkit-text-fill-color: var(--label, currentcolor); transition: transform .45s cubic-bezier(.7,0,.2,1); }
